@@ -31,3 +31,10 @@ Lets try adding text in multiple columns (trying several options). Columns as su
 | <div style="width:590px">property</div> | description                           |
 | --------------------------------------- | ------------------------------------- |
 | `border-bottom-right-radius`            | Defines the shape of the bottom-right |
+
+<table class="table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
