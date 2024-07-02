@@ -53,7 +53,7 @@ Can at least hack table width with empty image:
 
 <table border="0">
  <tr>
-    <td><b style="font-size:30px"><img src="https://github.com/danieltwigt/wiki_experiment/blob/main/ICARUS_cleanroom_small.jpg"></b></td>
+    <td><b style="font-size:30px text-align: center;"><img src="https://github.com/danieltwigt/wiki_experiment/blob/main/ICARUS_cleanroom_small.jpg"></b></td>
     <td><b style="font-size:30px">Title 2</b></td>
  </tr>
  <tr>
