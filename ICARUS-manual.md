@@ -22,7 +22,7 @@ Lets try adding text in multiple columns (trying several options). Columns as su
     <td><b style="font-size:30px">Title 2</b></td>
  </tr>
  <tr>
-    <td>Lorem ipsum ...</td>
+    <td><img width="441" height="1">Lorem ipsum ...</td>
     <td>Lorem ipsum ...</td>
  </tr>
 </table>
