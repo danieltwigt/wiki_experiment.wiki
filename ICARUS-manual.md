@@ -36,3 +36,8 @@ Lets try adding text in multiple columns (trying several options). Columns as su
 | --------------------------------------- | ------------------------------------- |
 | `border-bottom-right-radius`            | Defines the shape of the bottom-right |
 
+<style>
+    table {
+        width: 100%;
+    }
+</style>
