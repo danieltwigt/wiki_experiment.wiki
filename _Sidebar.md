@@ -1,4 +1,4 @@
-# My menu
+# ICARUS WIKI
 * [Home][Home]
 * [Manual][Manual]
 * [Start mission][Start mission]
