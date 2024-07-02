@@ -6,7 +6,7 @@ Now lets try included an image:
 
 ![Test linking to image in GitHub repo](https://github.com/danieltwigt/wiki_experiment/blob/main/ICARUS_cleanroom.jpg)
 
-Tests with image alignment:
+Tests with image alignment (embedding html in markdown):
 
 <img style="float: right;" src="https://github.com/danieltwigt/wiki_experiment/blob/main/ICARUS_cleanroom.jpg">
 
