@@ -1,8 +1,8 @@
 # My menu
-* [Home][home]
-* [Technical documentation][techdocs]
-* [User manual][usermanual]
+* [Home][Home]
+* [Manual][Manual]
+* [Start mission][Start mission]
 
-[home]: https://github.com/myproject/wiki/Home
-[techdocs]: https://github.com/myproject/wiki/Technical-documentation
-[usermanual]: https://github.com/myproject/wiki/User-manual
+[Home]: https://github.com/danieltwigt/wiki_experiment/wiki
+[Manual]: https://github.com/danieltwigt/wiki_experiment/wiki/ICARUS-manual
+[Start mission]: https://github.com/danieltwigt/wiki_experiment/wiki/Starting-your-mission
