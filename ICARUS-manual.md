@@ -28,4 +28,10 @@ Lets try adding text in multiple columns (trying several options). Columns as su
 | Text1 <br/> Text2 | ![stats-one](https://github-readme-stats.vercel.app/api?... |
 | Text3 <br/> Text4 | ![stats-two](https://github-readme-stats.vercel.app/api?... |
 
-"And here's to you, <span style="background-color:green">Mrs. Robinson</span>, Jesus loves you more than you will know."
+<div style="background-color:rgba(0, 0, 0, 0.0470588); text-align:center; vertical-align: middle; padding:40px 0;">
+<a href="/donate">DONATE</a>
+</div>
+
+<div style="background-color:rgba(0, 0, 0, 0.0470588); text-align:center; vertical-align: middle; padding:40px 0; margin-top:30px">
+<a href="/blog">VIEW THE BLOG</a>
+</div>
