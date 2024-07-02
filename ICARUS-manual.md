@@ -8,7 +8,7 @@ Now lets try included an image:
 
 ***
 
-Lets try adding text in multiple columns:
+Lets try adding text in multiple columns (trying several options). Columns as such don't seem to exist in Markdown, adding as a table.
 
 <table border="0">
  <tr>
