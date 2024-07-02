@@ -8,7 +8,7 @@ Now lets try included an image:
 
 Tests with image alignment (embedding html in markdown):
 
-<img style="float: left;" src="https://github.com/danieltwigt/wiki_experiment/blob/main/ICARUS_cleanroom_small.jpg">
+<img style="float: right" src="https://github.com/danieltwigt/wiki_experiment/blob/main/ICARUS_cleanroom_small.jpg">
 
 
 
