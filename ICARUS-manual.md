@@ -9,7 +9,7 @@ Now lets try included an image:
 Tests with image alignment (embedding html in markdown):
 
 <img style="float: right" width="150" height="100" src="https://github.com/danieltwigt/wiki_experiment/blob/main/ICARUS_cleanroom_small.jpg">
-<img style="float: right" src="https://github.com/danieltwigt/wiki_experiment/blob/main/ICARUS_cleanroom_small.jpg">
+<img style="right" src="https://github.com/danieltwigt/wiki_experiment/blob/main/ICARUS_cleanroom_small.jpg">
 
 
 Can't seem to influence background color, as this follows browser setting (dark or light). Can't define separate css in GitHub wiki (can overrule with extensions, but that is not really of use to us).
