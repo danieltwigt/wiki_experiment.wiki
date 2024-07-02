@@ -8,9 +8,9 @@ Now lets try included an image:
 
 Tests with image alignment:
 
-<img style="float: right;" src="[whatever.jpg](https://github.com/danieltwigt/wiki_experiment/blob/main/ICARUS_cleanroom.jpg)">
+<img style="float: right;" src="https://github.com/danieltwigt/wiki_experiment/blob/main/ICARUS_cleanroom.jpg">
 
-<img style="display: block; margin: auto;" src="[whatever.jpg](https://github.com/danieltwigt/wiki_experiment/blob/main/ICARUS_cleanroom.jpg)"/>
+<img style="display: block; margin: auto;" src="https://github.com/danieltwigt/wiki_experiment/blob/main/ICARUS_cleanroom.jpg"/>
 
 Can't seem to influence background color, as this follows browser setting (dark or light). Can't define separate css in GitHub wiki (can overrule with extensions, but that is not really of use to us).
 
