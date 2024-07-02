@@ -1,12 +1,3 @@
-<div style="background-color:rgba(0, 0, 0, 0.0470588); text-align:center; vertical-align: middle; padding:40px 0;">
-<a href="/donate">DONATE</a>
-</div>
-
-<div style="background-color:rgba(0, 0, 0, 0.0470588); text-align:center; vertical-align: middle; padding:40px 0; margin-top:30px">
-<a href="/blog">VIEW THE BLOG</a>
-</div>
-
-
 Welcome to the wiki_experiment wiki!
 
 This is an experiment to see how the GitHub wiki works, and what type of features are included.
@@ -14,6 +5,8 @@ This is an experiment to see how the GitHub wiki works, and what type of feature
 Now lets try included an image:
 
 ![Test linking to image in GitHub repo](https://github.com/danieltwigt/wiki_experiment/blob/main/ICARUS_cleanroom.jpg)
+
+Can't seem to influence background color, as this follows browser setting (dark or light). Can't define separate css in GitHub wiki (can overrule with extensions, but that is not really of use to us).
 
 ***
 
