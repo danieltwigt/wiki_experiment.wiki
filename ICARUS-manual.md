@@ -5,3 +5,18 @@ This is an experiment to see how the GitHub wiki works, and what type of feature
 Now lets try included an image:
 
 ![Test linking to image in GitHub repo](https://github.com/danieltwigt/wiki_experiment/blob/main/ICARUS_cleanroom.jpg)
+
+***
+
+Lets try adding text in multiple columns:
+
+<table border="0">
+ <tr>
+    <td><b style="font-size:30px">Title</b></td>
+    <td><b style="font-size:30px">Title 2</b></td>
+ </tr>
+ <tr>
+    <td>Lorem ipsum ...</td>
+    <td>Lorem ipsum ...</td>
+ </tr>
+</table>
