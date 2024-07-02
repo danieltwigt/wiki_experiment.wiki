@@ -24,10 +24,6 @@ Trying some smaller fonts:
   markdown color font styles
 </span>
 
-<div style="color:green">
-    Markdown inline css styles
-</div>
-
 None of it seems to work.
 
 Lets try adding text in multiple columns (trying several options). Columns as such don't seem to exist in Markdown, adding as a table.
