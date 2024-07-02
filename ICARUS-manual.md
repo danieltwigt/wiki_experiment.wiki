@@ -1,3 +1,7 @@
+table {
+    width:100%;
+}
+
 Welcome to the wiki_experiment wiki!
 
 This is an experiment to see how the GitHub wiki works, and what type of features are included.
@@ -32,9 +36,3 @@ Lets try adding text in multiple columns (trying several options). Columns as su
 | --------------------------------------- | ------------------------------------- |
 | `border-bottom-right-radius`            | Defines the shape of the bottom-right |
 
-<table class="table">
-<colgroup>
-<col style="width: 50%">
-<col style="width: 50%">
-</colgroup>
-<thead>
