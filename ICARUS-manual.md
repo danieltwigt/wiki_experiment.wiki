@@ -16,6 +16,9 @@ Can't seem to influence background color, as this follows browser setting (dark 
 
 ***
 
+Trying some smaller fonts:
+<span style="font-size:0.5em;">Text goes here</span>
+
 Lets try adding text in multiple columns (trying several options). Columns as such don't seem to exist in Markdown, adding as a table.
 
 <table border="0">
