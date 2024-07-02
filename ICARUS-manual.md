@@ -28,3 +28,6 @@ Lets try adding text in multiple columns (trying several options). Columns as su
 | Text1 <br/> Text2 | ![stats-one](https://github-readme-stats.vercel.app/api?... |
 | Text3 <br/> Text4 | ![stats-two](https://github-readme-stats.vercel.app/api?... |
 
+| <div style="width:290px">property</div> | description                           |
+| --------------------------------------- | ------------------------------------- |
+| `border-bottom-right-radius`            | Defines the shape of the bottom-right |
