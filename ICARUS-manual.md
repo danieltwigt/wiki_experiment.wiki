@@ -20,6 +20,10 @@ Trying some smaller fonts:
 <span style="font-size:0.5em;">Text goes here</span>
 <p style="font-size: 16px;">Your content here</p>
 
+<span style="color:green;font-weight:700;font-size:20px">
+markdown color font styles
+</span>
+
 Lets try adding text in multiple columns (trying several options). Columns as such don't seem to exist in Markdown, adding as a table.
 
 <table border="0">
