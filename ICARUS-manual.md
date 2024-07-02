@@ -16,7 +16,7 @@ Can't seem to influence background color, as this follows browser setting (dark 
 
 Lets try adding text in multiple columns (trying several options). Columns as such don't seem to exist in Markdown, adding as a table.
 
-<table border="0">
+<table border="0" width: 100%>
  <tr>
     <td><b style="font-size:30px">Title</b></td>
     <td><b style="font-size:30px">Title 2</b></td>
@@ -35,9 +35,3 @@ Lets try adding text in multiple columns (trying several options). Columns as su
 | <div style="width:590px">property</div> | description                           |
 | --------------------------------------- | ------------------------------------- |
 | `border-bottom-right-radius`            | Defines the shape of the bottom-right |
-
-<style>
-    table {
-        width: 100%;
-    }
-</style>
