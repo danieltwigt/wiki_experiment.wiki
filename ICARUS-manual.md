@@ -51,4 +51,15 @@ Can at least hack table width with empty image:
 | --------------------------------------- | ------------------------------------- |
 | `border-bottom-right-radius`            | Defines the shape of the bottom-right |
 
+<table border="0">
+ <tr>
+    <td><b style="font-size:30px"><img style="float: right" width="150" height="100" src="https://github.com/danieltwigt/wiki_experiment/blob/main/ICARUS_cleanroom_small.jpg"></b></td>
+    <td><b style="font-size:30px">Title 2</b></td>
+ </tr>
+ <tr>
+    <td><img width="441" height="1">Lorem ipsum ...</td>
+    <td>Lorem ipsum ...</td>
+ </tr>
+</table>
+
 Doesn't seem a way to hide table lines in GitHub wiki
