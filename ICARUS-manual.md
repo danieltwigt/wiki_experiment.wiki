@@ -42,11 +42,6 @@ Can at least hack table width with empty image:
  </tr>
 </table>
 
-|**Information A**|**Information B**|
-|:---:|:---:|
-| Text1 <br/> Text2 | ![stats-one](https://github-readme-stats.vercel.app/api?... |
-| Text3 <br/> Text4 | ![stats-two](https://github-readme-stats.vercel.app/api?... |
-
 | <div style="width:590px">property</div> | description                           |
 | --------------------------------------- | ------------------------------------- |
 | `border-bottom-right-radius`            | Defines the shape of the bottom-right |
