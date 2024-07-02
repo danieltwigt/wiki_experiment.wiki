@@ -52,8 +52,8 @@ Can at least hack table width with empty image:
 | `border-bottom-right-radius`            | Defines the shape of the bottom-right |
 
 <table border="0" style="border-collapse: collapse; border: none;">
- <tr>
-    <td align="center"><img src="https://github.com/danieltwigt/wiki_experiment/blob/main/ICARUS_cleanroom_small.jpg"></td>
+ <tr style="border: none;">
+    <td align="center" style="border: none;"><img src="https://github.com/danieltwigt/wiki_experiment/blob/main/ICARUS_cleanroom_small.jpg"></td>
     <td><b style="font-size:30px">Title 2</b></td>
  </tr>
  <tr>
