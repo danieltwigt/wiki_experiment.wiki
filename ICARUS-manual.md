@@ -24,6 +24,9 @@ Trying some smaller fonts:
   markdown color font styles
 </span>
 
+<div style="color:green">
+    Markdown inline css styles
+</div>
 
 None of it seems to work.
 
