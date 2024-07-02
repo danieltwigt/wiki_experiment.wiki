@@ -16,6 +16,11 @@ Lets try adding text in multiple columns:
     <td><b style="font-size:30px">Title 2</b></td>
  </tr>
  <tr>
+
+|**Information A**|**Information B**|
+|:---:|:---:|
+| Text1 <br/> Text2 | ![stats-one](https://github-readme-stats.vercel.app/api?... |
+| Text3 <br/> Text4 | ![stats-two](https://github-readme-stats.vercel.app/api?... |
     <td>Lorem ipsum ...</td>
     <td>Lorem ipsum ...</td>
  </tr>
